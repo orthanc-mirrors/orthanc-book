@@ -129,7 +129,7 @@ the ``DicomWeb`` section of the Orthanc configuration file::
       "AllowedHosts" : [],            // List of trusted values for the host guessed from the "Host", "X-Forwarded-Host"
                                       // and "Forwarded" HTTP headers.
                                       // e.g: ["dicomweb.mydomain.org", "*.mydomain.org", "orthanc.local:8042"]
-                                      // You must defined either "Host" or "AllowedHosts" (recommanded way).
+                                      // You must define either "Host" or "AllowedHosts" (recommended way).
                                       // If Orthanc is accessed only via "localhost" or "127.0.0.1", there is no need
                                       // to configure any of them.
                                       // (since release 1.25)
