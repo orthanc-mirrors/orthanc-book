@@ -110,6 +110,7 @@ but can be specified to control the way Orthanc is run.
 - ``LOGDIR=/logs`` will start Orthanc with the ``--logdir=/logs`` option (introduced in 21.9.1)
 - ``LOGFILE=/logs`` will start Orthanc with the ``--logfile=/logs/orthanc.log`` option (introduced in 21.9.1)
 - ``LOGS_THREADNAMES_IN_CONTEXT`` will start Orthanc with the ``--logs-threadnames-in-context`` option (introduced in 26.7.0)
+- ``ORTHANC_STARTUP_EXTRA_ARGS`` can be used to pass extra arguments at the Orthanc startup command; e.g. ``--verbose-dicom`` (introduced in 26.12.0)
 - ``ORTHANC_JSON`` can be used to pass a JSON "root" configuration (see below).
 - ``ORTHANC_PASSWORD`` can be used to create an `orthanc` user and set his password (introduced in 26.7.0).
 - ``BEFORE_ORTHANC_STARTUP_SCRIPT`` can be used to `run a custom script <https://groups.google.com/g/orthanc-users/c/EXjTq2ZU1vw/m/02CwW1jzAQAJ>`__ before starting Orthanc.
